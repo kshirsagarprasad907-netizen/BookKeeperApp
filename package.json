@@ -1,0 +1,22 @@
+{
+  "name": "bookkeeper",
+  "version": "1.0.0",
+  "description": "Package for bookKeeper App",
+  "license": "ISC",
+  "author": "Prasad K",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "seed": "node ./public/script/seed.js",
+    "modify": "node ./public/script/modify.js"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "dotenv": "^18.0.8",
+    "express": "^5.3.0",
+    "pg": "^8.23.1",
+    "postgres": "^3.4.9"
+  }
+}
