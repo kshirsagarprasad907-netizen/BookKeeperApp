@@ -2,7 +2,7 @@
 
 BookKeeper is a simple library inventory management application built with Node.js, Express, and PostgreSQL.
 
-The application allows users to view books, borrow books, and return books while keeping track of available copies in a PostgreSQL database. Book data is initially imported from the OpenLibrary API using a custom database seeding script. Each book starts with a fixed inventory count, and the application updates availability as books are borrowed or returned. 【1-581c93】【2-341ebd】
+The application allows users to view books, borrow books, and return books while keeping track of available copies in a PostgreSQL database. Book data is initially imported from the OpenLibrary API using a custom database seeding script. Each book starts with a fixed inventory count, and the application updates availability as books are borrowed or returned.
 
 ---
 
